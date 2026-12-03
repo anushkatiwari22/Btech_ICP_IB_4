@@ -1,0 +1,11 @@
+MEMBER 3 — REAL-TIME GAMEPLAY
+Own the host/player live-game screens, Socket.IO client/server, game state machine, timers, scoring and game persistence.
+Agree on socket event names and payloads with the other members before changing contracts.
+
+
+IMPORTANT:
+- This is a module work-package, not a standalone runnable app.
+- First clone/pull the complete shared GitHub repository.
+- Copy/compare only your assigned files into that repository.
+- Commit your changes on your own feature branch and open a Pull Request.
+- Do not push these ZIP files as substitutes for source-code commits.
